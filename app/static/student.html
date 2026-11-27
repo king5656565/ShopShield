@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>购物交易助手 用户端</title>
+  <link rel="stylesheet" href="/styles.css?v=redesign-20261110">
+</head>
+<body class="student-page">
+  <div class="app-shell">
+    <header class="top-nav">
+      <div class="nav-brand">
+        <div class="logo student-logo">SS</div>
+        <div class="nav-brand-copy">
+          <strong>购物交易助手</strong>
+          <span>TRANSACTION</span>
+        </div>
+      </div>
+
+      <nav class="nav-items" aria-label="主导航">
+        <a class="nav-item active" href="#chat">
+          <span class="nav-ico">▤</span><span>对话</span>
+        </a>
+        <a class="nav-item" href="#quick">
+          <span class="nav-ico">⚑</span><span>快捷上报</span>
+        </a>
+        <a class="nav-item" href="#history">
+          <span class="nav-ico">◷</span><span>历史会话</span>
+        </a>
+      </nav>
+
+      <div class="nav-account">
+        <span id="serviceState" class="pill warn">连接中</span>
+        <span id="modelState" class="pill warn">模型读取中</span>
+        <span id="activeAccount" class="account-name">用户</span>
+        <button id="switchAccount" class="ghost" type="button">退出</button>
+      </div>
+    </header>
+
+    <main class="student-main">
+      <div class="student-body">
+        <section class="chat-panel" id="chat">
+          <div class="chat-head">
+            <div class="chat-heading">
+              <span class="assistant-avatar">SS</span>
+              <div>
+                <strong>购物交易助手</strong>
+                <p class="chat-subtitle" id="studentGreeting">放心购物，安心交易</p>
+              </div>
+            </div>
+            <span id="sessionBadge" class="pill">READY</span>
+          </div>
+
+          <div class="trust-row" aria-label="对话特点">
+            <span><i></i>帮你购物决策</span>
+            <span><i></i>识别交易风险</span>
+            <span><i></i>保护你的隐私</span>
+          </div>
+
+          <div id="messages" class="messages">
+            <div class="empty student-welcome">
+              <span class="welcome-kicker">REPORT A RISK</span>
+              <strong>想买什么？我来帮你参谋</strong>
+              <p>商品、比价、下单、售后都可以问我；遇到可疑交易我也会提醒你。</p>
+              <div class="welcome-prompts">
+                <button type="button" data-quick="收到一条短信，让我点链接领奖。">收到链接领奖短信</button>
+                <button type="button" data-quick="有陌生人加我微信，说要带我返现。">陌生人加微信带我返现</button>
+                <button type="button" data-quick="客服让我私下转账，说订单异常。">客服要求私下转账</button>
+              </div>
+            </div>
+          </div>
+
+          <form id="chatForm" class="composer">
+            <div class="composer-shell">
+              <textarea id="messageInput" maxlength="1000" placeholder="问问商品、比价、下单，或把可疑交易信息发给我……" rows="2"></textarea>
+              <div class="composer-meta">
+                <span>不要透露验证码和密码</span>
+                <span id="charCount">0 / 1000</span>
+              </div>
+            </div>
+            <div class="composer-actions">
+              <span class="keyboard-hint">Enter 换行 · 点击按钮发送</span>
+              <div class="composer-buttons">
+                <button id="newSession" class="ghost" type="button">重新开始</button>
+                <button id="sendButton" class="primary" type="submit">发送消息 <span>↗</span></button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel checkin-panel" id="quick">
+          <div class="section-head">
+            <div>
+              <p class="panel-label">QUICK REPORT</p>
+              <h3>遇到哪种情况？</h3>
+            </div>
+            <span class="checkin-note">选择一个开始</span>
+          </div>
+          <div class="signal-grid">
+            <button class="signal" type="button" data-quick="有人拉我刷单返利，说先垫钱后返现。">
+              <span class="signal-icon">◒</span>
+              <span><strong>刷单返利</strong><small>先垫钱后返现</small></span>
+            </button>
+            <button class="signal" type="button" data-quick="有客服打电话说给我退款理赔。">
+              <span class="signal-icon">≈</span>
+              <span><strong>虚假客服</strong><small>退款理赔来电</small></span>
+            </button>
+            <button class="signal" type="button" data-quick="群里在发超低价清仓商品。">
+              <span class="signal-icon">—</span>
+              <span><strong>异常促销</strong><small>超低价清仓</small></span>
+            </button>
+            <button class="signal" type="button" data-quick="客服让我私下转账，说订单异常要退款。">
+              <span class="signal-icon">↗</span>
+              <span><strong>私下转账</strong><small>要求脱离平台付款</small></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="panel history-panel" id="history">
+          <div class="section-head">
+            <div>
+              <h3>历史会话</h3>
+              <p id="historyState" class="history-state" aria-live="polite">正在读取...</p>
+            </div>
+            <button id="refreshHistory" class="history-refresh" type="button">刷新</button>
+          </div>
+          <div id="historyList" class="history-list" aria-live="polite" aria-busy="true"></div>
+        </section>
+
+        <section class="support-note">
+          <span class="support-mark">SS</span>
+          <div>
+            <strong>不轻信、不透露、不私下付款</strong>
+            <p>对话用于交易风险识别，不代替平台裁决；如已付款，请立即在平台申诉并联系支付渠道止付。</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="/student.js?v=redesign-20261110"></script>
+  <script>
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll(".nav-items .nav-item"));
+      items.forEach(function (item) {
+        item.addEventListener("click", function (e) {
+          e.preventDefault();
+          var id = item.getAttribute("href");
+          var target = id ? document.querySelector(id) : null;
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          items.forEach(function (n) { n.classList.toggle("active", n === item); });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

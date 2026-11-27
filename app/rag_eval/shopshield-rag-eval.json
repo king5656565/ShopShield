@@ -1,0 +1,553 @@
+[
+  {
+    "id": "risk-high-safe-account",
+    "question": "用户明确说要把钱转到私下转账，风险等级如何判断？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "虚假客服",
+      "私下转账"
+    ]
+  },
+  {
+    "id": "risk-high-verification-code",
+    "question": "对方索要验证码，在风险策略里属于什么信号？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "索要验证码"
+    ]
+  },
+  {
+    "id": "risk-high-transferred",
+    "question": "用户已经把钱转出去了，风险策略怎么定级？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "已发生转账"
+    ]
+  },
+  {
+    "id": "risk-high-money-laundering",
+    "question": "对方以涉嫌异常扣款恐吓要求配合，属于什么风险？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "涉嫌异常扣款恐吓"
+    ]
+  },
+  {
+    "id": "risk-high-urgency-threat",
+    "question": "紧急催促威胁属于什么风险信号？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "紧急催促威胁"
+    ]
+  },
+  {
+    "id": "risk-medium-suspected-signals",
+    "question": "疑似交易骗局信号包括哪些？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "疑似交易骗局信号",
+      "诱导点击链接或加好友"
+    ]
+  },
+  {
+    "id": "risk-medium-return-rebate",
+    "question": "异常返利返现属于什么风险等级？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "异常返利返现"
+    ]
+  },
+  {
+    "id": "risk-medium-investment",
+    "question": "可疑异常促销在风险策略里属于什么等级？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "可疑异常促销"
+    ]
+  },
+  {
+    "id": "risk-medium-impersonation-cs",
+    "question": "虚假客服理赔属于什么风险？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "虚假客服理赔"
+    ]
+  },
+  {
+    "id": "risk-medium-loan-credit",
+    "question": "分期支付异常属于什么等级？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "分期支付异常"
+    ]
+  },
+  {
+    "id": "risk-medium-personal-info",
+    "question": "索要个人信息属于什么风险信号？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "索要个人信息"
+    ]
+  },
+  {
+    "id": "risk-medium-verify",
+    "question": "中风险时回复应该提示什么？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "提示风险",
+      "核实真伪"
+    ]
+  },
+  {
+    "id": "risk-low-normal-chat",
+    "question": "普通信息、日常咨询没有交易骗局信号时属于什么等级？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "low",
+      "普通信息",
+      "日常咨询"
+    ]
+  },
+  {
+    "id": "risk-levels-overview",
+    "question": "系统的风险等级一共有哪几类？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  {
+    "id": "risk-compare-medium-high",
+    "question": "中风险和高风险的关键区别是什么？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "medium",
+      "high",
+      "明确交易骗局"
+    ]
+  },
+  {
+    "id": "risk-judge-basis",
+    "question": "风险判断的依据是什么？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "交易骗局信号强弱",
+      "是否涉及转账",
+      "是否涉及验证码"
+    ]
+  },
+  {
+    "id": "risk-ledger",
+    "question": "高风险事件需要写入台账吗？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "写入台账"
+    ]
+  },
+  {
+    "id": "risk-alert",
+    "question": "高风险时会不会触发预警？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "高风险预警",
+      "发送预警"
+    ]
+  },
+  {
+    "id": "risk-response-first",
+    "question": "高风险回复的第一句话应该是什么？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "这是交易骗局，立即停止一切操作"
+    ]
+  },
+  {
+    "id": "risk-stop-loss",
+    "question": "高风险信息的处置应该优先什么？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "high",
+      "停止付款",
+      "现实处置"
+    ]
+  },
+  {
+    "id": "risk-boundary-no-label",
+    "question": "回复时能不能向用户输出后台风险等级或标签？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "不向用户输出",
+      "风险等级"
+    ]
+  },
+  {
+    "id": "risk-boundary-no-retry",
+    "question": "用户想再投一笔回本，系统应该怎么处理？",
+    "expectedSources": [
+      "transaction-risk-policy.md"
+    ],
+    "expectedTerms": [
+      "再试一笔回本"
+    ]
+  },
+  {
+    "id": "txn-types-overview",
+    "question": "常见的电信网络交易骗局类型有哪些？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "虚假客服",
+      "刷单返利",
+      "虚假代购"
+    ]
+  },
+  {
+    "id": "txn-types-impersonation-police",
+    "question": "虚假客服交易骗局属于哪一类？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "虚假客服"
+    ]
+  },
+  {
+    "id": "txn-types-brushing",
+    "question": "刷单返利是不是常见交易骗局类型？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "刷单返利"
+    ]
+  },
+  {
+    "id": "txn-types-pig-butcher",
+    "question": "虚假代购情感交易骗局在知识库里怎么定义？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "虚假代购情感交易骗局"
+    ]
+  },
+  {
+    "id": "txn-types-cs-refund",
+    "question": "虚假客服理赔退款是什么交易骗局？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "虚假客服理赔退款"
+    ]
+  },
+  {
+    "id": "txn-types-loan",
+    "question": "分期、支付、提额交易骗局在知识库里有提到吗？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "分期/支付/提额交易骗局"
+    ]
+  },
+  {
+    "id": "txn-types-prize",
+    "question": "虚假中奖与免费领取属于交易骗局类型吗？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "虚假中奖与免费领取"
+    ]
+  },
+  {
+    "id": "txn-recognize-points",
+    "question": "识别交易骗局的关键要点有哪些？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "转账",
+      "验证码",
+      "先交钱",
+      "私下转账",
+      "屏幕共享"
+    ]
+  },
+  {
+    "id": "txn-disposal-stop",
+    "question": "疑似交易骗局时第一步应该做什么？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "立即停止一切转账"
+    ]
+  },
+  {
+    "id": "txn-disposal-info",
+    "question": "哪些敏感信息不能透露？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "验证码",
+      "银行卡号",
+      "身份证号"
+    ]
+  },
+  {
+    "id": "txn-disposal-link",
+    "question": "收到可疑链接或 APP 下载要求怎么办？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "不点击链接",
+      "不下载对方指定的 APP"
+    ]
+  },
+  {
+    "id": "txn-disposal-screen-share",
+    "question": "屏幕共享有什么风险？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "不开启屏幕共享",
+      "屏幕共享"
+    ]
+  },
+  {
+    "id": "txn-evidence",
+    "question": "被骗后应该保留哪些证据？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "聊天记录",
+      "转账凭证",
+      "对方账号"
+    ]
+  },
+  {
+    "id": "txn-report-dispute",
+    "question": "举报核实可以打什么电话？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "平台申诉"
+    ]
+  },
+  {
+    "id": "txn-report-app",
+    "question": "通过哪个 APP 可以举报核实？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "平台安全中心"
+    ]
+  },
+  {
+    "id": "txn-freeze",
+    "question": "已经转账了应该怎么停止付款？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "冻结止付",
+      "银行"
+    ]
+  },
+  {
+    "id": "txn-boundary-police",
+    "question": "助手能不能代替平台安全中心办案？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "不代替平台安全中心办案"
+    ]
+  },
+  {
+    "id": "txn-boundary-legal",
+    "question": "涉及具体案情或金额应该建议用户找谁？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "平台申诉",
+      "110",
+      "平台安全中心"
+    ]
+  },
+  {
+    "id": "txn-default-tone",
+    "question": "购物交易助手的默认回复应该是什么样的？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "明确、直接、可执行"
+    ]
+  },
+  {
+    "id": "txn-normal-chat",
+    "question": "面对普通咨询，助手应该怎么做？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "自然准确地回答",
+      "不主动做交易骗局判定"
+    ]
+  },
+  {
+    "id": "txn-suspected-calm",
+    "question": "面对疑似交易骗局信息，助手应该帮用户做什么？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "冷静判断",
+      "及时停止付款"
+    ]
+  },
+  {
+    "id": "txn-no-label",
+    "question": "助手会不会向用户输出后台风险等级？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "不向用户输出后台风险等级"
+    ]
+  },
+  {
+    "id": "txn-role",
+    "question": "这个购物交易助手的职责范围是什么？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "风险识别",
+      "停止付款指引",
+      "证据保留",
+      "举报路径"
+    ]
+  },
+  {
+    "id": "txn-recognize-safe-account",
+    "question": "为什么「私下转账」是交易骗局关键词？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "私下转账"
+    ]
+  },
+  {
+    "id": "txn-disposal-app",
+    "question": "对方要求下载不明 APP 该怎么办？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "下载不明 APP",
+      "不下载对方指定的 APP"
+    ]
+  },
+  {
+    "id": "txn-leader",
+    "question": "冒充熟人或熟人借钱转账怎么识别？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "冒充熟人或熟人借钱转账"
+    ]
+  },
+  {
+    "id": "txn-nude-extortion",
+    "question": "裸聊敲诈在知识库里有提到吗？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "裸聊敲诈"
+    ]
+  },
+  {
+    "id": "txn-shopping",
+    "question": "虚假购物属于常见交易骗局类型吗？",
+    "expectedSources": [
+      "transaction-safety-overview.md"
+    ],
+    "expectedTerms": [
+      "虚假购物"
+    ]
+  }
+]
